@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#ea580c"/>
+  <!-- Fork (left) -->
+  <path d="M10.5 7v5.5a2.5 2.5 0 0 0 2.5 2.5v0a2.5 2.5 0 0 0 2.5-2.5V7M13 7v18" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Knife (right) -->
+  <path d="M21 7c1.65 0 2.5 1.8 2.5 4.5 0 2-.85 3.5-2.5 4V25" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
